@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this software when using the optimizer or analysis scripts."
+type: software
+title: "PhyMF-Sizer: Dual-Space Multi-Fidelity Optimization"
+authors:
+  - name: "PhyMF-Sizer Authors"
+license: MIT
+keywords:
+  - Bayesian optimization
+  - multi-fidelity modeling
+  - analog circuit sizing
